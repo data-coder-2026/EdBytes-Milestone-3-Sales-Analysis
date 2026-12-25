@@ -126,6 +126,8 @@ sales.csv – Original clean sales dataset.
 
 sales_dirty.csv – Dataset containing a duplicate record.
 
+EdBytes_sales_cleaned.csv - Cleaned dataset after removing duplicates and handling empty rows.
+
 ## 🏁 Conclusion
 
 The analysis highlights differences in revenue contribution across regions and product categories. Bags emerged as the leading revenue-generating category, while West recorded the highest regional revenue. These findings demonstrate how Python-based data analysis can turn raw sales records into useful business insights.
