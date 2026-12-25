@@ -1,8 +1,8 @@
-# EdVyro-Milestone-3-Sales-Analysis
+# EdBytes-Milestone-3-Sales-Analysis
 
 # 📊 Sales Data Analysis & Business Insights
 
-## EdVyro Internship | Milestone 3 – My First Analysis Notebook
+## EdBytes Internship | Milestone 3 – My First Analysis Notebook
 
 ## 📌 Project Overview
 
@@ -120,7 +120,7 @@ The following analyses were performed:
 
 ## 📁 Project Files
 
-EdVyro_Milestone_3_Sales_Analysis.ipynb – Completed analysis notebook.
+EdBytes_Milestone_3_Sales_Analysis.ipynb – Completed analysis notebook.
 
 sales.csv – Original clean sales dataset.
 
@@ -132,13 +132,13 @@ The analysis highlights differences in revenue contribution across regions and p
 
 ## 👩‍💻 Project Information
 
-**Organization:**  EdVyro
+**Organization:**  EdBytes
 
 **Program:** Internship
 
 **Milestone:** 3
 
-**Task:** Your First Analysis Notebook
+**Task:** My First Analysis Notebook
 
 **Domain:** Data Analytics
 
