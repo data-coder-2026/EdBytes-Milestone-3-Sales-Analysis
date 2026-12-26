@@ -138,7 +138,7 @@ The analysis highlights differences in revenue contribution across regions and p
 
 **Program:** Internship
 
-**Milestone:** 3
+**Milestone:** 2
 
 **Task:** My First Analysis Notebook
 
